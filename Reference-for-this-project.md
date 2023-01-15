@@ -8,3 +8,4 @@
 - [ThePrimeagen](https://www.youtube.com/watch?v=w7i4amO_zaE&t=445s)
 - [TJ DeVries](https://www.youtube.com/watch?v=stqUbv-5u2s)
 - [Josean Martinez](https://www.youtube.com/watch?v=vdn_pKJUda8)
+- [Chris@Machine](https://www.youtube.com/watch?v=ctH-a-1eUME&list=PLhoH5vyxr6Qq41NFL4GvhFp-WLd5xzIzZ)
